@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Travel Explorer</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="search-area">
+        <input type="text" id="searchInput" placeholder="beach, temple, country">
+        <button onclick="searchRecommendation()">Search</button>
+        <button onclick="clearResults()">Clear</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>EXPLORE DREAM DESTINATIONS</h1>
+
+        <p>
+            Discover beaches, temples and countries around the world.
+            Experience different cultures and create unforgettable memories.
+        </p>
+
+        <button class="book-btn">Book Now</button>
+    </div>
+</section>
+
+<div id="results" class="results"></div>
+
+<script src="travel_recommendation.js"></script>
+
+</body>
+</html>

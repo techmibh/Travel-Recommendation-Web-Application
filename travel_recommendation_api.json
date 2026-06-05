@@ -1,0 +1,38 @@
+{
+  "beaches": [
+    {
+      "name": "Maldives Beach",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "description": "Crystal clear water and white sandy beaches."
+    },
+    {
+      "name": "Bora Bora",
+      "imageUrl": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21",
+      "description": "A tropical paradise famous for luxury resorts."
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat",
+      "imageUrl": "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b",
+      "description": "World-famous temple complex in Cambodia."
+    },
+    {
+      "name": "Golden Temple",
+      "imageUrl": "https://images.unsplash.com/photo-1585135497273-1a86b09fe70e",
+      "description": "Sacred Sikh temple in India."
+    }
+  ],
+  "countries": [
+    {
+      "name": "Japan",
+      "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "description": "Land of technology, tradition and beautiful landscapes."
+    },
+    {
+      "name": "Switzerland",
+      "imageUrl": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2",
+      "description": "Beautiful mountains, lakes and scenic villages."
+    }
+  ]
+}
